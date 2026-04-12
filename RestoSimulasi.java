@@ -1,7 +1,7 @@
 class Resto {
     private int chickenStock = 100;
 
-    public void serveCustomer(String cashierName) {
+    public synchronized void serveCustomer(String cashierName) { //diubah menjadi synchronized untuk menerapkan sistem "antre"
         if (chickenStock > 0) {
             try { Thread.sleep(10); } catch (InterruptedException e) {}
             
